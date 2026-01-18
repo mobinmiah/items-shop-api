@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Modern Sofa",
+    "description": "A sleek and comfortable modern sofa perfect for any living room. Features premium fabric and ergonomic design.",
+    "price": 899.99,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&h=400&fit=crop",
+    "category": "Furniture"
+  },
+  {
+    "id": 2,
+    "name": "Wireless phones",
+    "description": "High-quality wireless phones with noise cancellation and 30-hour battery life.",
+    "price": 199.99,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop",
+    "category": "Electronics"
+  },
+  {
+    "id": 3,
+    "name": "Ceramic Vase",
+    "description": "Elegant handcrafted ceramic vase with minimalist design. Perfect for modern home decor.",
+    "price": 49.99,
+    "image": "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?w=400&h=400&fit=crop",
+    "category": "Decor"
+  },
+  {
+    "id": 4,
+    "name": "Standing Desk",
+    "description": "Adjustable standing desk with electric height control. Promotes better posture and health.",
+    "price": 499.99,
+    "image": "https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?w=400&h=400&fit=crop",
+    "category": "Furniture"
+  },
+  {
+    "id": 5,
+    "name": "Coffee Maker",
+    "description": "Premium coffee maker with programmable settings and thermal carafe. Makes the perfect brew.",
+    "price": 129.99,
+    "image": "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=400&h=400&fit=crop",
+    "category": "Kitchen"
+  },
+  {
+    "id": 6,
+    "name": "Smart Watch",
+    "description": "Fitness tracking smartwatch with heart rate monitor, GPS, and 7-day battery life.",
+    "price": 299.99,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop",
+    "category": "Electronics"
+  }
+]
